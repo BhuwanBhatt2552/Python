@@ -12,10 +12,10 @@
 
     "debug.breakpointsView.presentation": "tree",
     "debug.console.fontSize": 14,
-    
+
     "chat.editor.fontSize": 14,
     "chat.fontSize": 14,
-        
+
     "workbench.colorTheme": "Visual Studio Light - C++",
     "workbench.preferredLightColorTheme": "Visual Studio Dark",
     "workbench.settings.applyToAllProfiles": [
@@ -27,24 +27,24 @@
         "terminal.integrated.fontSize",
         "markdown.preview.fontSize"
     ],
-    
-    "scm.inputFontSize": 13.5,
+
+    "scm.inputFontSize": 14,
 
     "terminal.integrated.tabs.location": "left",
     "terminal.integrated.fontFamily": "Cascadia Code",
-    "terminal.integrated.fontSize": 13.5,
+    "terminal.integrated.fontSize": 14,
     "terminal.integrated.fontWeight": "normal",
-    
-    "markdown.preview.fontSize": 12,
+
+    "markdown.preview.fontSize": 13,
     "security.workspace.trust.untrustedFiles": "open",
-    
+
     "vscode-edge-devtools.webhintInstallNotification": true,
-    
+
     "editor.fontLigatures": true,
-    "editor.fontSize": 13.5,
+    "editor.fontSize": 16,
     "editor.fontWeight": "normal",
     "editor.fontFamily": "Cascadia Code",
-    
+
     "window.density.layout": "default",
     "window.autoDetectColorScheme": true,
     "window.autoDetectHighContrast": false,
@@ -52,7 +52,12 @@
     "code-runner.runInTerminal": true,
     "explorer.confirmDelete": false,
 
-    
+    "notebook.output.fontSize": 13,
+    "notebook.markup.fontSize": 13,
+    "notebook.output.fontFamily": "Cascadia Code",
+
+
+
     "json.schemas": [ ]
 
 }
