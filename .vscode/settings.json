@@ -52,8 +52,8 @@
     "code-runner.runInTerminal": true,
     "explorer.confirmDelete": false,
 
-    "notebook.output.fontSize": 13,
-    "notebook.markup.fontSize": 13,
+    "notebook.output.fontSize": 15,
+    "notebook.markup.fontSize": 15,
     "notebook.output.fontFamily": "Cascadia Code",
 
 
