@@ -32,16 +32,16 @@
 
     "terminal.integrated.tabs.location": "left",
     "terminal.integrated.fontFamily": "Cascadia Code",
-    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontSize": 15,
     "terminal.integrated.fontWeight": "normal",
 
-    "markdown.preview.fontSize": 14,
+    "markdown.preview.fontSize": 15,
     "security.workspace.trust.untrustedFiles": "open",
 
     "vscode-edge-devtools.webhintInstallNotification": true,
 
     "editor.fontLigatures": true,
-    "editor.fontSize": 14,
+    "editor.fontSize": 15,
     "editor.fontWeight": "normal",
     "editor.fontFamily": "Cascadia Code",
 
@@ -52,9 +52,9 @@
     "code-runner.runInTerminal": true,
     "explorer.confirmDelete": false,
 
-    "notebook.output.fontSize": 14,
+    "notebook.output.fontSize": 15,
     "notebook.markup.fontFamily": "Cascadia Code",
-    "notebook.markup.fontSize": 14,
+    "notebook.markup.fontSize": 15,
     "notebook.output.fontFamily": "Cascadia Code",
 
 
